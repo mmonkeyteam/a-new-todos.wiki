@@ -7,6 +7,6 @@ This wiki contains additional development information and links to projects and 
 * [Technical documentation][techdocs]
 * [Domain documentation][domdocs]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[domdocs]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/mmonkeyteam/a-new-todos/wiki
+[techdocs]: https://github.com/mmonkeyteam/a-new-todos/wiki/techdocs
+[domdocs]: https://github.com/mmonkeyteam/a-new-todos/wiki/domdocs
