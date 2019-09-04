@@ -6,5 +6,5 @@ This page contains all the documentation about the application.
 * [User Service][userService]
 * [TodoList Service][todolistService]
 
-[userService]: https://github.com/mmonkeyteam/a-new-todos/wiki/domdocs/userService
-[todolistService]: https://github.com/mmonkeyteam/a-new-todos/wiki/domdocs/todolistService
+[userService]: https://github.com/mmonkeyteam/a-new-todos/wiki/userService
+[todolistService]: https://github.com/mmonkeyteam/a-new-todos/wiki/todolistService
