@@ -1,0 +1,1 @@
+This documentation is about core concepts about **Gradle**.
