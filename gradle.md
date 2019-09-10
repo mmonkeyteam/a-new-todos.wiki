@@ -1,6 +1,6 @@
 This documentation is about core concepts about **Gradle**.
 
-## main commands:
+## Main commands:
 
 `gradle tasks`
 
