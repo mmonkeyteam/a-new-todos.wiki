@@ -1,0 +1,1 @@
+* ##### A good Gradle Java basic tutorial: [getting-started-with-gradle](https://www.petrikainulainen.net/programming/gradle/getting-started-with-gradle-creating-a-multi-project-build/)
