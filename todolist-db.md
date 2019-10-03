@@ -31,4 +31,4 @@ A todolist is a collection of activities. Each activity has various features and
 
 ## 3. Last diagram version:
 
-![todolist](https://github.com/mmonkeyteam/todolist/blob/develop/db/todolist-schema-v1.jpg)
+![todolist](https://github.com/mmonkeyteam/todolist/blob/develop/db/todolist-schema-v1.png)
