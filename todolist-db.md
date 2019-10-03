@@ -2,7 +2,7 @@
 
 A todolist is a collection of activities. Each activity has various features and we will describe them better below.
 
-## 1.  Database SQL scripts: [todolist.sql](https://github.com/mmonkeyteam/a-new-todos/blob/develop/todolist-service/db/todolist-ddl.sql)
+## 1.  Database SQL scripts: [todolist.sql](https://github.com/mmonkeyteam/todolist/tree/develop/db/todolist-ddl.sql)
 ## 2. Entities description:
 
     todolist
